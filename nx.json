@@ -38,5 +38,7 @@
         "runtime": "pnpm --version"
       }
     ]
-  }
+  },
+  "nxCloudId": "6b109908fb8f7b5271414bf6",
+  "nxCloudUrl": "https://staging.nx.app"
 }
